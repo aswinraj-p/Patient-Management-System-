@@ -1,0 +1,14 @@
+{
+  "name": "patientcare-hms",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PatientCare Hospital & Patient Management System",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:backend": "npm --prefix backend run start:dev",
+    "dev:frontend": "npm --prefix frontend run dev -- --port 5174",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "lint": "npm --prefix frontend run lint",
+    "seed": "npm --prefix backend run seed"
+  }
+}

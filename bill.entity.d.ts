@@ -1,0 +1,31 @@
+import { Patient } from './patient.entity';
+import { Appointment } from './appointment.entity';
+import { Doctor } from './doctor.entity';
+import { Department } from './department.entity';
+import { BillItem } from './bill-item.entity';
+import { Payment } from './payment.entity';
+export declare class Bill {
+    id: number;
+    billNumber: string;
+    patientId: number;
+    patient: Patient;
+    appointmentId: number;
+    appointment: Appointment;
+    doctorId: number;
+    doctor: Doctor;
+    departmentId: number;
+    department: Department;
+    billDate: string;
+    subtotal: number;
+    discount: number;
+    taxAmount: number;
+    totalAmount: number;
+    paidAmount: number;
+    balanceAmount: number;
+    paymentStatus: string;
+    notes: string;
+    items: BillItem[];
+    payments: Payment[];
+    createdAt: Date;
+    updatedAt: Date;
+}
